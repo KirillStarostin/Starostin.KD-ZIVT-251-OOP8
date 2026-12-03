@@ -122,7 +122,7 @@ PrintMembers(typeof(Neptun));
 Console.ReadKey();
 
 // Чтение полей и свойств экземпляра earth
-Earth earth = new Earth();
+Earth earth = Earth.Instance;
 Console.WriteLine($"\n\n\nЧтение полей и свойств {earth.Name}");
 ReadFieldsAndProps(earth);
 Console.WriteLine();

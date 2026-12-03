@@ -78,55 +78,55 @@
     {
         private static readonly Earth _instance = new Earth();
         public static Earth Instance => _instance;
-        public Earth() : base("Земля", 54573768, 85685648) { }
+        private Earth() : base("Земля", 54573768, 85685648) { }
     }
 
     public sealed class Jupiter : Planet
     {
         private static readonly Jupiter _instance = new Jupiter();
         public static Jupiter Instance => _instance;
-        public Jupiter() : base("Юпитер", 6843877, 79458638) { }
+        private Jupiter() : base("Юпитер", 6843877, 79458638) { }
     }
 
     public sealed class Venera : Planet
     {
         private static readonly Venera _instance = new Venera();
         public static Venera Instance => _instance;
-        public Venera() : base("Венера", 568386, 4586990) { }
+        private Venera() : base("Венера", 568386, 4586990) { }
     }
 
     public sealed class Mars : Planet
     {
         private static readonly Mars _instance = new Mars();
         public static Mars Instance => _instance;
-        public Mars() : base("Марс", 7946800, 57805686) { }
+        private Mars() : base("Марс", 7946800, 57805686) { }
     }
 
     public sealed class Mercury : Planet
     {
         private static readonly Mercury _instance = new Mercury();
         public static Mercury Instance => _instance;
-        public Mercury() : base("Меркурий", 75997, 798085975) { }
+        private Mercury() : base("Меркурий", 75997, 798085975) { }
     }
 
     public sealed class Saturn : Planet
     {
         private static readonly Saturn _instance = new Saturn();
         public static Saturn Instance => _instance;
-        public Saturn() : base("Сатурн", 80709797, 79576859) { }
+        private Saturn() : base("Сатурн", 80709797, 79576859) { }
     }
 
     public sealed class Uran : Planet
     {
         private static readonly Uran _instance = new Uran();
         public static Uran Instance => _instance;
-        public Uran() : base("Уран", 7074979, 5879476) { }
+        private Uran() : base("Уран", 7074979, 5879476) { }
     }
 
     public sealed class Neptun : Planet
     {
         private static readonly Neptun _instance = new Neptun();
         public static Neptun Instance => _instance;
-        public Neptun() : base("Нептун", 7946864, 68468436) { }
+        private Neptun() : base("Нептун", 7946864, 68468436) { }
     }
 }
